@@ -1,0 +1,20 @@
+{
+  "name": "mac-automation",
+  "version": "0.1.0",
+  "description": "Local-first macOS automation for Edge, Accessibility, screenshots, launchd workflows, and app smoke tests.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "automationctl": "./bin/automationctl",
+    "AutomationHub": "./bin/AutomationHub"
+  },
+  "scripts": {
+    "automationctl": "bun run src/cli.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.3",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build and coverage output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Runtime artifacts
+.automationhub/
+runs/
+artifacts/
+*.log
+*.ndjson
+*.xcresult/
+*.png
+*.jpg
+*.jpeg
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Bun/npm cache noise
+.bun/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+

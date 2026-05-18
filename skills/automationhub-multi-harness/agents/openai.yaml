@@ -1,0 +1,4 @@
+interface:
+  display_name: "AutomationHub Multi-Harness"
+  short_description: "Operate AutomationHub across CLI, RPC, and UI"
+  default_prompt: "Use $automationhub-multi-harness to choose the right AutomationHub harness and complete the requested local automation safely."
